@@ -4599,6 +4599,36 @@
       "data_start": "2021-11-27",
       "data_end": "2026-11-27",
       "model_path": "models/los_angeles/v_20261128T204048Z/model.joblib"
+    },
+    {
+      "city": "mountain_view",
+      "version": "20261129T210346Z",
+      "trained_at": "20261129T210346Z",
+      "train_rows": 1797,
+      "validation_mae_c": 2.097,
+      "data_start": "2021-11-28",
+      "data_end": "2026-11-28",
+      "model_path": "models/mountain_view/v_20261129T210346Z/model.joblib"
+    },
+    {
+      "city": "san_francisco",
+      "version": "20261129T210346Z",
+      "trained_at": "20261129T210346Z",
+      "train_rows": 1797,
+      "validation_mae_c": 1.661,
+      "data_start": "2021-11-28",
+      "data_end": "2026-11-28",
+      "model_path": "models/san_francisco/v_20261129T210346Z/model.joblib"
+    },
+    {
+      "city": "los_angeles",
+      "version": "20261129T210346Z",
+      "trained_at": "20261129T210346Z",
+      "train_rows": 1797,
+      "validation_mae_c": 3.611,
+      "data_start": "2021-11-28",
+      "data_end": "2026-11-28",
+      "model_path": "models/los_angeles/v_20261129T210346Z/model.joblib"
     }
   ]
 }
